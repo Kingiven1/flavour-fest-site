@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Flavour Fest — April 8–12, 2027 · Panama City</title>
-<meta name="description" content="Flavour Fest returns to Panama City April 8–12, 2027 — the biggest one yet. Join the list for early access.">
+<title>Flavour Fest — Panama 2027 · April 8–12</title>
+<meta name="description" content="Flavour Fest returns to Panama City, April 8–12, 2027. Music, dining, culture and connection. Join the list for festival announcements and booking updates.">
 
 <!-- Favicon -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <!-- Open Graph / social preview -->
-<meta property="og:title" content="Flavour Fest — April 8–12, 2027 · Panama City">
-<meta property="og:description" content="The biggest Flavour Fest yet is coming to Panama City April 8–12, 2027. Join the list for early access.">
+<meta property="og:title" content="Flavour Fest — Panama 2027 · April 8–12">
+<meta property="og:description" content="Music. Dining. Culture. Connection. Flavour Fest returns to Panama City, April 8–12, 2027.">
 <meta property="og:image" content="https://www.flavourfestworldwide.com/social-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,290 +21,245 @@
 
 <!-- Twitter card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Flavour Fest — April 8–12, 2027 · Panama City">
-<meta name="twitter:description" content="The biggest Flavour Fest yet is coming to Panama City April 8–12, 2027. Join the list for early access.">
+<meta name="twitter:title" content="Flavour Fest — Panama 2027 · April 8–12">
+<meta name="twitter:description" content="Music. Dining. Culture. Connection. Flavour Fest returns to Panama City, April 8–12, 2027.">
 <meta name="twitter:image" content="https://www.flavourfestworldwide.com/social-share.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,900;1,9..144,500&family=General+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
 <style>
   :root{
-    --ink:#0c0f0e;
-    --ink-soft:#141817;
-    --cream:#f7f2e7;
-    --cream-dim:#cfc8b8;
-    --mango:#ff7a3d;
-    --flame:#ff3d6e;
-    --violet:#8a5cff;
-    --gold:#d2a45c;
-    --line: rgba(247,242,231,0.14);
-    --gradient-sunset: linear-gradient(120deg, var(--mango) 0%, var(--flame) 45%, var(--violet) 100%);
+    --navy:#081B2D;
+    --ocean:#142E45;
+    --amber:#F5AB32;
+    --burnt:#B8561E;
+    --ivory:#F5E3B4;
+    --ivory-dim:rgba(245,227,180,0.7);
+    --line: rgba(245,227,180,0.14);
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
   body{
-    background:var(--ink);
-    color:var(--cream);
+    background:var(--navy);
+    color:var(--ivory);
     font-family:'General Sans', -apple-system, sans-serif;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
   }
   a{color:inherit;}
-  .wrap{max-width:1180px; margin:0 auto; padding:0 28px;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1320px; margin:0 auto; padding:0 48px;}
   .eyebrow{
     font-family:'Space Mono', monospace;
     font-size:12px;
     letter-spacing:0.18em;
     text-transform:uppercase;
-    color:var(--gold);
+    color:var(--amber);
     display:flex; align-items:center; gap:10px;
   }
-  .eyebrow::before{content:''; width:18px; height:1px; background:var(--gold); display:inline-block;}
-
-  /* ---------- background texture ---------- */
-  .grain{
-    position:fixed; inset:0; pointer-events:none; z-index:2; opacity:0.05; mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  .eyebrow::before{content:''; width:18px; height:1px; background:var(--amber); display:inline-block;}
+  .sr-only{
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+    clip:rect(0,0,0,0); white-space:nowrap; border:0;
   }
 
   /* ---------- header ---------- */
   header{
-    position:fixed; top:0; left:0; right:0; z-index:20;
+    position:fixed; top:0; left:0; right:0; z-index:30;
     display:flex; align-items:center; justify-content:space-between;
-    padding:22px 28px;
-    backdrop-filter:blur(10px);
-    background:linear-gradient(to bottom, rgba(12,15,14,0.85), rgba(12,15,14,0));
+    padding:22px 48px;
+    background:var(--navy);
+    border-bottom:1px solid var(--line);
   }
   .wordmark{
-    font-family:'Fraunces', serif; font-weight:900; font-size:20px; letter-spacing:0.01em;
+    font-family:'Fraunces', serif; font-weight:900; font-size:19px; letter-spacing:0.01em;
+    display:flex; align-items:center; gap:16px;
   }
-  .wordmark em{font-style:italic; color:var(--mango); font-weight:500;}
-  nav{display:flex; gap:22px; align-items:center;}
-  nav a{font-size:13px; letter-spacing:0.04em; text-decoration:none; color:var(--cream-dim); transition:color .2s;}
-  nav a:hover{color:var(--cream);}
-  .btn-tix{
-    background:var(--gradient-sunset); color:var(--ink); font-weight:600; font-size:13px;
-    padding:10px 18px; border-radius:100px; text-decoration:none; letter-spacing:0.02em;
-    box-shadow:0 4px 20px rgba(255,61,110,0.25);
-    border:none; cursor:pointer; font-family:'General Sans', sans-serif;
+  .wordmark em{font-style:italic; color:var(--amber); font-weight:500;}
+  .wordmark .dates{
+    font-family:'Space Mono', monospace; font-style:normal; font-weight:400; font-size:11px;
+    letter-spacing:0.08em; color:var(--ivory-dim); border-left:1px solid var(--line); padding-left:16px;
+    text-transform:uppercase;
   }
+  nav{display:flex; gap:30px; align-items:center;}
+  nav a{font-size:13px; letter-spacing:0.04em; text-decoration:none; color:var(--ivory-dim); transition:color .2s;}
+  nav a:hover{color:var(--ivory);}
+  .btn-primary{
+    background:var(--amber); color:var(--navy); font-weight:700; font-size:13px;
+    padding:14px 28px; border-radius:6px; text-decoration:none; letter-spacing:0.06em; text-transform:uppercase;
+    border:none; cursor:pointer; font-family:'General Sans', sans-serif; display:inline-block;
+    transition:background .2s, transform .2s; min-height:44px; line-height:16px;
+  }
+  .btn-primary:hover{background:#ffbb4d; transform:translateY(-1px);}
+  .btn-primary:disabled{opacity:0.6; cursor:default; transform:none;}
+  .btn-link{
+    color:var(--ivory); font-weight:600; font-size:13px; text-decoration:none;
+    letter-spacing:0.06em; text-transform:uppercase;
+    border-bottom:2px solid var(--amber); padding-bottom:4px; transition:opacity .2s;
+  }
+  .btn-link:hover{opacity:0.7;}
+
+  /* ---------- hamburger / mobile menu ---------- */
+  .hamburger{
+    display:none; flex-direction:column; justify-content:center; gap:5px;
+    width:44px; height:44px; background:none; border:none; cursor:pointer; padding:0;
+  }
+  .hamburger span{display:block; width:22px; height:2px; margin:0 auto; background:var(--ivory); border-radius:2px; transition:transform .25s ease, opacity .25s ease;}
+  .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .hamburger.open span:nth-child(2){opacity:0;}
+  .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .mobile-menu{
+    display:none; position:fixed; top:0; left:0; right:0; bottom:0; z-index:29;
+    background:var(--navy); flex-direction:column; align-items:center; justify-content:center; gap:30px;
+  }
+  .mobile-menu.open{display:flex;}
+  .mobile-menu a{font-family:'Fraunces', serif; font-weight:600; font-size:26px; text-decoration:none; color:var(--ivory);}
+  .mobile-menu a.btn-primary{font-family:'General Sans', sans-serif; font-size:16px; margin-top:6px;}
 
   /* ---------- hero ---------- */
   .hero{
-    position:relative;
-    min-height:100vh;
-    display:flex; flex-direction:column; justify-content:center;
-    padding:140px 0 80px;
-    overflow:hidden;
-  }
-  .hero-glow{
-    position:absolute; inset:-20% -10% auto -10%; height:120%;
-    background:
-      radial-gradient(60% 50% at 20% 15%, rgba(255,122,61,0.35), transparent 60%),
-      radial-gradient(50% 45% at 85% 10%, rgba(138,92,255,0.30), transparent 60%),
-      radial-gradient(55% 60% at 50% 100%, rgba(255,61,110,0.22), transparent 65%);
-    z-index:0;
-    animation:drift 18s ease-in-out infinite alternate;
-  }
-  @keyframes drift{ from{transform:translateY(0px) scale(1);} to{transform:translateY(20px) scale(1.04);} }
-  .horizon{
-    position:absolute; left:0; right:0; bottom:0; height:1px;
-    background:var(--gradient-sunset); opacity:0.6; z-index:1;
+    position:relative; padding:160px 0 0;
+    background:var(--navy);
   }
   .hero-inner{
-    position:relative; z-index:2;
-    display:flex; align-items:center; justify-content:space-between; gap:56px;
+    display:flex; align-items:flex-end; gap:56px; padding-bottom:0;
   }
+  .divider{
+    width:100%; height:28px; margin:0; display:block;
+  }
+  .divider path{stroke:var(--amber); stroke-width:2; fill:none; opacity:0.8;}
   .hero-text{flex:1; min-width:0;}
-  .hero-video-wrap{flex-shrink:0;}
-  .hero-video-wrap .recap-video{width:300px;}
-  .hero .eyebrow{margin-bottom:22px;}
+  .hero-text .eyebrow{margin-bottom:22px;}
   h1.hero-title{
-    font-family:'Fraunces', serif; font-weight:900; font-size:clamp(40px, 6vw, 84px);
-    line-height:0.96; letter-spacing:-0.01em;
+    font-family:'Fraunces', serif; font-weight:900; font-size:clamp(42px, 5.6vw, 78px);
+    line-height:0.98; letter-spacing:-0.01em;
   }
   h1.hero-title .accent{
-    font-style:italic; font-weight:500;
-    background:var(--gradient-sunset); -webkit-background-clip:text; background-clip:text; color:transparent;
+    color:var(--amber);
+  }
+  .hero-dates{
+    margin-top:22px; font-family:'Space Mono', monospace; font-size:15px; letter-spacing:0.08em;
+    color:var(--ivory); text-transform:uppercase;
   }
   .hero-sub{
-    margin-top:26px; max-width:520px; font-size:17px; line-height:1.6; color:var(--cream-dim);
+    margin-top:20px; max-width:460px; font-size:17px; line-height:1.6; color:var(--ivory-dim);
   }
-  .hero-tags{
-    margin-top:18px; display:flex; flex-wrap:wrap; gap:10px; font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.05em; color:var(--gold);
+  .hero-cta{margin-top:40px; margin-bottom:56px; display:flex; gap:22px; flex-wrap:wrap; align-items:center;}
+  .hero-cta .btn-primary{padding:17px 34px; font-size:13px;}
+  .hero-flyer-wrap{flex-shrink:0; width:460px; align-self:flex-end;}
+  .hero-flyer{
+    width:100%; border-radius:10px 10px 0 0;
+    box-shadow:0 30px 70px rgba(0,0,0,0.55);
   }
-  .hero-tags span{border:1px solid var(--line); padding:6px 12px; border-radius:100px;}
-  .hero-cta{margin-top:38px; display:flex; gap:16px; flex-wrap:wrap; align-items:center;}
-  .btn-primary{
-    background:var(--gradient-sunset); color:var(--ink); font-weight:600; font-size:15px;
-    padding:16px 30px; border-radius:100px; text-decoration:none;
-    box-shadow:0 8px 30px rgba(255,61,110,0.3);
-    transition:transform .2s;
-    border:none; cursor:pointer; font-family:'General Sans', sans-serif; display:inline-block;
-  }
-  .btn-primary:hover{transform:translateY(-2px);}
-  .btn-primary:disabled{opacity:0.6; cursor:default; transform:none;}
-  .btn-ghost{
-    border:1px solid var(--line); color:var(--cream); font-weight:500; font-size:15px;
-    padding:15px 28px; border-radius:100px; text-decoration:none; transition:border-color .2s, background .2s;
-  }
-  .btn-ghost:hover{border-color:var(--gold); background:rgba(210,164,92,0.08);}
-
-  /* ---------- boarding pass (signature element) ---------- */
-  .pass-section{padding:40px 0 120px; position:relative; z-index:2;}
-  .pass{
-    position:relative;
-    display:grid; grid-template-columns:1fr auto 1fr;
-    background:var(--ink-soft);
-    border:1px solid var(--line);
-    border-radius:18px;
-    overflow:hidden;
-    max-width:920px; margin:0 auto;
-    text-decoration:none; color:inherit; cursor:pointer;
-    transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease;
-  }
-  .pass:hover{
-    transform:translateY(-4px);
-    border-color:var(--gold);
-    box-shadow:0 16px 40px rgba(0,0,0,0.35);
-  }
-  .pass-cta{
-    font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.06em; color:var(--gold);
-    padding-top:4px; opacity:0.85;
-  }
-  .pass-main{padding:34px 36px; display:flex; flex-direction:column; gap:20px;}
-  .pass-route{display:flex; align-items:center; gap:18px;}
-  .pass-city{font-family:'Fraunces', serif; font-weight:900; font-size:34px;}
-  .pass-city small{display:block; font-family:'Space Mono', monospace; font-weight:400; font-size:11px; letter-spacing:0.1em; color:var(--cream-dim); margin-top:4px;}
-  .pass-plane{flex:1; height:1px; background:repeating-linear-gradient(to right, var(--gold) 0 8px, transparent 8px 14px); position:relative;}
-  .pass-plane::after{content:'✈'; position:absolute; right:0; top:-11px; color:var(--gold); font-size:16px;}
-  .pass-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:6px;}
-  .pass-field{font-family:'Space Mono', monospace;}
-  .pass-field label{display:block; font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); margin-bottom:6px;}
-  .pass-field div{font-size:14px; color:var(--cream);}
-  .pass-stub{
-    padding:34px 30px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:14px;
-    background:rgba(255,255,255,0.02);
-  }
-  .pass-perf{
-    position:relative; width:1px; background-image:radial-gradient(circle, var(--ink) 3px, transparent 3px);
-    background-size:1px 16px; background-repeat:repeat-y;
-  }
-  .pass-perf::before, .pass-perf::after{
-    content:''; position:absolute; left:50%; transform:translateX(-50%); width:26px; height:26px;
-    background:var(--ink); border-radius:50%;
-  }
-  .pass-perf::before{top:-13px;} .pass-perf::after{bottom:-13px;}
-  .countdown{display:flex; gap:14px;}
-  .countdown div{text-align:center;}
-  .countdown .num{font-family:'Fraunces', serif; font-weight:900; font-size:30px; line-height:1;}
-  .countdown .lbl{font-family:'Space Mono', monospace; font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:var(--cream-dim); margin-top:6px;}
-  .pass-gate{font-family:'Space Mono', monospace; font-size:11px; color:var(--gold); letter-spacing:0.08em;}
+  .hero-text{padding-bottom:56px;}
 
   /* ---------- section shell ---------- */
-  section{padding:100px 0; position:relative; z-index:2;}
-  .section-head{max-width:640px; margin-bottom:56px;}
+  section{padding:56px 0; position:relative;}
+  .section-head{max-width:620px;}
   .section-head h2{
-    font-family:'Fraunces', serif; font-weight:900; font-size:clamp(32px, 4.5vw, 52px); margin-top:18px; line-height:1.02;
+    font-family:'Fraunces', serif; font-weight:900; font-size:clamp(30px, 4vw, 46px); margin-top:16px; line-height:1.05;
   }
-  .section-head p{color:var(--cream-dim); font-size:16px; margin-top:16px; line-height:1.6;}
+  .section-head p{color:var(--ivory-dim); font-size:16px; margin-top:16px; line-height:1.6;}
 
-  /* ---------- recap video (self-hosted) ---------- */
+  /* ---------- introduction ---------- */
+  .intro{display:flex; align-items:center; gap:64px;}
+  .intro-text{flex:1; min-width:0;}
+  .intro-photo{flex-shrink:0; width:460px;}
+  .intro-photo img{border-radius:10px; box-shadow:0 20px 50px rgba(0,0,0,0.4); aspect-ratio:4/5; object-fit:cover;}
+
+  /* ---------- experience chapters ---------- */
+  .chapter{display:flex; align-items:center; gap:64px; margin-top:80px;}
+  .chapter:first-of-type{margin-top:56px;}
+  .chapter.reverse{flex-direction:row-reverse;}
+  .chapter-photo{flex:1; min-width:0;}
+  .chapter-photo img{width:100%; border-radius:10px; box-shadow:0 20px 50px rgba(0,0,0,0.4); aspect-ratio:1/1; object-fit:cover;}
+  .chapter-text{flex:1; min-width:0;}
+  .chapter-text .eyebrow{margin-bottom:14px;}
+  .chapter-text h3{font-family:'Fraunces', serif; font-weight:900; font-size:clamp(24px,3vw,34px); line-height:1.1;}
+  .chapter-text p{margin-top:14px; color:var(--ivory-dim); font-size:16px; line-height:1.6; max-width:420px;}
+
+  /* ---------- recap gallery ---------- */
+  .recap-video-wrap{margin-bottom:56px;}
   .recap-video{
-    width:100%; max-width:380px; aspect-ratio:9/16; border-radius:18px;
-    border:1px solid var(--line); box-shadow:0 20px 50px rgba(0,0,0,0.4);
-    background:var(--ink-soft); display:block; object-fit:cover;
+    width:100%; max-width:640px; border-radius:10px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4); background:var(--ocean); display:block;
   }
-
-  /* ---------- photo gallery ---------- */
-  .gallery-head{margin-top:70px; margin-bottom:24px;}
-  .gallery-grid{
-    display:grid; grid-template-columns:repeat(4, 1fr); gap:14px;
-  }
-  .gallery-grid img{
-    width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:12px;
-    border:1px solid var(--line);
-  }
+  .gallery-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px;}
+  .gallery-grid img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,0.35);}
   .gallery-empty{
-    grid-column:1 / -1;
-    border:1px dashed var(--line); border-radius:14px; padding:60px 20px; text-align:center;
-    color:var(--cream-dim); font-family:'Space Mono', monospace; font-size:13px;
+    grid-column:1 / -1; border:1px dashed var(--line); border-radius:14px; padding:60px 20px; text-align:center;
+    color:var(--ivory-dim); font-family:'Space Mono', monospace; font-size:13px;
   }
 
-  .event-name{font-size:19px; font-weight:600;}
-  .event-meta{font-family:'Space Mono', monospace; font-size:12px; color:var(--gold); letter-spacing:0.03em;}
-
-  /* ---------- launch / signup banner ---------- */
-  .launch{
-    border:1px solid var(--line); border-radius:22px; padding:56px 48px;
-    background:radial-gradient(90% 130% at 0% 0%, rgba(255,122,61,0.14), transparent 60%), var(--ink-soft);
-    display:flex; justify-content:space-between; align-items:center; gap:40px; flex-wrap:wrap;
+  /* ---------- final CTA ---------- */
+  .final-cta{
+    border-top:2px solid var(--amber); border-radius:0; padding:64px 0 0;
+    background:transparent;
+    display:flex; justify-content:space-between; align-items:center; gap:48px; flex-wrap:wrap;
   }
-  .launch h2{font-family:'Fraunces', serif; font-weight:900; font-size:clamp(28px,3.5vw,40px); max-width:520px; line-height:1.05;}
-  .launch p{color:var(--cream-dim); margin-top:14px; max-width:480px; line-height:1.6;}
+  .final-cta h2{font-family:'Fraunces', serif; font-weight:900; font-size:clamp(28px,3.5vw,42px); max-width:460px; line-height:1.08;}
+  .final-cta p{color:var(--ivory-dim); margin-top:14px; max-width:420px; line-height:1.6;}
   .signup{display:flex; gap:0; flex:1; min-width:280px; max-width:420px;}
   .signup input{
-    flex:1; background:transparent; border:1px solid var(--line); border-right:none;
-    border-radius:100px 0 0 100px; padding:15px 20px; color:var(--cream); font-size:14px; font-family:'General Sans', sans-serif;
+    flex:1; background:var(--navy); border:1px solid var(--line); border-right:none;
+    border-radius:6px 0 0 6px; padding:15px 20px; color:var(--ivory); font-size:14px; font-family:'General Sans', sans-serif;
+    min-height:44px;
   }
-  .signup input:focus{outline:none; border-color:var(--gold);}
-  .signup input::placeholder{color:var(--cream-dim);}
+  .signup input:focus{outline:2px solid var(--amber); outline-offset:2px;}
+  .signup input::placeholder{color:var(--ivory-dim);}
   .signup button{
-    border:none; background:var(--gradient-sunset); color:var(--ink); font-weight:600; font-size:14px;
-    padding:0 26px; border-radius:0 100px 100px 0; cursor:pointer; white-space:nowrap;
+    border:none; background:var(--amber); color:var(--navy); font-weight:700; font-size:13px;
+    letter-spacing:0.06em; text-transform:uppercase;
+    padding:0 26px; border-radius:0 6px 6px 0; cursor:pointer; white-space:nowrap; min-height:44px;
   }
+  .signup button:hover{background:#ffbb4d;}
   .signup button:disabled{opacity:0.6; cursor:default;}
-  .signup-note{font-family:'Space Mono', monospace; font-size:11px; color:var(--cream-dim); margin-top:10px;}
+  .signup-note{font-family:'Space Mono', monospace; font-size:11px; color:var(--ivory-dim); margin-top:10px;}
   .signup-wrap{display:flex; flex-direction:column; flex:1; min-width:280px; max-width:420px;}
 
   /* ---------- footer ---------- */
   footer{
     border-top:1px solid var(--line); padding:44px 0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;
   }
-  .foot-links{display:flex; gap:22px; font-size:13px; color:var(--cream-dim);}
-  .foot-links a{text-decoration:none; transition:color .2s; background:none; border:none; cursor:pointer; font:inherit; padding:0;}
-  .foot-links a:hover{color:var(--cream);}
-  .foot-tag{font-family:'Space Mono', monospace; font-size:11px; color:var(--cream-dim); letter-spacing:0.05em;}
+  .foot-links{display:flex; gap:22px; font-size:13px; color:var(--ivory-dim);}
+  .foot-links a{text-decoration:none; transition:color .2s;}
+  .foot-links a:hover{color:var(--ivory);}
+  .foot-tag{font-family:'Space Mono', monospace; font-size:11px; color:var(--ivory-dim); letter-spacing:0.05em;}
 
-  /* ---------- hamburger menu ---------- */
-  .hamburger{
-    display:none; flex-direction:column; justify-content:center; gap:5px;
-    width:36px; height:36px; background:none; border:none; cursor:pointer; padding:0;
-  }
-  .hamburger span{display:block; width:100%; height:2px; background:var(--cream); border-radius:2px; transition:transform .25s ease, opacity .25s ease;}
-  .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  .hamburger.open span:nth-child(2){opacity:0;}
-  .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-
-  .mobile-menu{
-    display:none; position:fixed; top:0; left:0; right:0; bottom:0; z-index:19;
-    background:var(--ink); flex-direction:column; align-items:center; justify-content:center; gap:28px;
-  }
-  .mobile-menu.open{display:flex;}
-  .mobile-menu a{
-    font-family:'Fraunces', serif; font-weight:600; font-size:28px; text-decoration:none; color:var(--cream);
-  }
-  .mobile-menu a.btn-tix{
-    font-family:'General Sans', sans-serif; font-size:16px; margin-top:10px;
-  }
-
-  @media (max-width:800px){
-    nav{gap:14px;}
-    nav a:not(.btn-tix){display:none;}
+  @media (max-width:980px){
+    .wrap{padding:0 24px;}
+    header{padding:18px 24px;}
+    nav{gap:16px;}
+    nav a:not(.btn-primary){display:none;}
     .hamburger{display:flex;}
-    .hero-inner{flex-direction:column; align-items:flex-start; gap:36px;}
-    .hero-video-wrap{align-self:center;}
-    .hero-video-wrap .recap-video{width:240px;}
-    .pass{grid-template-columns:1fr;}
-    .pass-perf{width:100%; height:1px; background-image:radial-gradient(circle, var(--ink) 3px, transparent 3px); background-size:16px 1px; background-repeat:repeat-x;}
-    .pass-perf::before, .pass-perf::after{top:50%; left:-13px; transform:translateY(-50%);}
-    .pass-perf::after{left:auto; right:-13px;}
+
+    .hero{padding:110px 0 64px;}
+    .hero-inner{flex-direction:column-reverse; align-items:stretch; gap:32px;}
+    .hero-flyer-wrap{width:100%; max-width:280px; margin:0 auto;}
+    .hero-cta{margin-top:32px;}
+
+    .intro{flex-direction:column; gap:32px;}
+    .intro-photo{width:100%; max-width:420px;}
+
+    .chapter, .chapter.reverse{flex-direction:column; gap:24px; margin-top:56px;}
+    .chapter-photo{width:100%;}
+
     .gallery-grid{grid-template-columns:repeat(2, 1fr);}
 
-    .launch{flex-direction:column; align-items:flex-start;}
+    .final-cta{flex-direction:column; align-items:flex-start; padding:40px 28px;}
     .signup, .signup-wrap{max-width:100%;}
+
+    section{padding:40px 0;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
   }
 </style>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -326,107 +281,136 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
 </head>
 <body>
 
-<div class="grain"></div>
-
 <header>
-  <div class="wordmark">FLAVOUR <em>FEST</em></div>
+  <div class="wordmark">FLAVOUR <em>FEST</em><span class="dates">Apr 8–12</span></div>
   <nav>
-    <a href="#recap">2026 Recap</a>
-    <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Instagram</a>
-    <a class="btn-tix" href="#signup">Join the List</a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
+    <a href="#experience">Experience</a>
+    <a href="#recap">Recap</a>
+    <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Stay Connected</a>
+    <a class="btn-primary" href="#signup" id="nav-cta">Join the List</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 </header>
 
 <div class="mobile-menu" id="mobile-menu">
-  <a href="#recap">2026 Recap</a>
-  <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Instagram</a>
-  <a class="btn-tix" href="#signup">Join the List</a>
+  <a href="#experience">Experience</a>
+  <a href="#recap">Recap</a>
+  <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Stay Connected</a>
+  <a class="btn-primary" href="#signup" id="nav-cta-mobile">Join the List</a>
 </div>
 
 <section class="hero">
-  <div class="hero-glow"></div>
-  <div class="horizon"></div>
   <div class="wrap hero-inner">
     <div class="hero-text">
-      <div class="eyebrow">April 8–12, 2027 · Panama City</div>
-      <h1 class="hero-title">Flavour Fest<br>is coming back <span class="accent">bigger than ever.</span></h1>
-      <p class="hero-sub">April 8–12, 2027 — the biggest Flavour Fest yet, in Panama City. Years of dining, culture, and nightlife, all building to this. Get on the list now for early access.</p>
-      <div class="hero-tags">
-        <span>Dining</span><span>Culture</span><span>Nightlife</span>
-      </div>
+      <div class="eyebrow">Save The Date</div>
+      <h1 class="hero-title">Flavour Fest<br><span class="accent">Panama 2027</span></h1>
+      <div class="hero-dates">April 8–12 · Panama City, Panama</div>
+      <p class="hero-sub">Music. Dining. Culture. Connection. A gathering of music lovers, travelers and locals, returning to Panama City for the biggest Flavour Fest yet.</p>
       <div class="hero-cta">
-        <a class="btn-primary" href="#signup">Join the List</a>
-        <a class="btn-ghost" href="#recap">Relive 2026</a>
+        <a class="btn-primary" href="#signup" id="hero-cta-primary">Join the List</a>
+        <a class="btn-link" href="#experience">Explore the Experience</a>
       </div>
     </div>
-    <div class="hero-video-wrap">
-      <video class="recap-video" controls playsinline poster="">
-        <source src="recap/recap-video.mp4" type="video/mp4">
-      </video>
+    <div class="hero-flyer-wrap">
+      <img class="hero-flyer" src="/_vercel/image?url=%2Fassets%2Fflavour-fest-panama-2027.png&amp;w=800&amp;q=85" alt="Flavour Fest Panama 2027 festival artwork — April 8–12, Panama City skyline at sunset">
+    </div>
+  </div>
+  <svg class="divider" viewBox="0 0 1320 28" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,14 C220,-6 440,34 660,14 C880,-6 1100,34 1320,14"/>
+  </svg>
+</section>
+
+<section class="intro">
+  <div class="wrap intro">
+    <div class="intro-text">
+      <div class="eyebrow">Welcome</div>
+      <h2 style="font-family:'Fraunces', serif; font-weight:900; font-size:clamp(28px,3.5vw,40px); margin-top:16px; line-height:1.08;">Come for the music. Connect through the culture.</h2>
+      <p style="margin-top:18px; color:var(--ivory-dim); font-size:16px; line-height:1.65; max-width:460px;">A gathering of music lovers, travelers and locals. Discover Panama through its sounds, food and people.</p>
+    </div>
+    <div class="intro-photo">
+      <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-01.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests connecting at a past event" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
 
-<section class="pass-section">
+<section id="experience">
   <div class="wrap">
-    <a href="#recap" class="pass">
-      <div class="pass-main">
-        <div class="pass-route">
-          <div class="pass-city">ORIGIN<small>YOUR CITY</small></div>
-          <div class="pass-plane"></div>
-          <div class="pass-city">PTY<small>Panama City</small></div>
-        </div>
-        <div class="pass-grid">
-          <div class="pass-field"><label>Dates</label><div>Apr 8–12, 2027</div></div>
-          <div class="pass-field"><label>Status</label><div>Save the Date</div></div>
-          <div class="pass-field"><label>Experience</label><div>Flavour Fest</div></div>
-        </div>
-        <div class="pass-cta">Relive 2026 & get ready ↓</div>
+    <div class="section-head">
+      <div class="eyebrow">The Experience</div>
+      <h2>Three chapters. One weekend.</h2>
+      <p>Broad strokes of what Flavour Fest Panama 2027 is building toward — full lineup, venues and schedule to follow as they're confirmed.</p>
+    </div>
+
+    <div class="chapter">
+      <div class="chapter-photo">
+        <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-02.jpg&amp;w=600&amp;q=80" alt="Crowd dancing at a past Flavour Fest night" loading="lazy" decoding="async">
       </div>
-      <div class="pass-perf"></div>
-      <div class="pass-stub">
-        <div class="eyebrow" style="margin:0;">Coming</div>
-        <div class="countdown">
-          <div><div class="num">APR 8–12</div><div class="lbl">Panama City</div></div>
-        </div>
-        <div class="pass-gate">GATE: PANAMA CITY</div>
+      <div class="chapter-text">
+        <div class="eyebrow">Music &amp; Nightlife</div>
+        <h3>Global sounds. Shared dance floors.</h3>
+        <p>From sunset sets to late nights out — the soundtrack that's carried every Flavour Fest so far.</p>
       </div>
-    </a>
+    </div>
+
+    <div class="chapter reverse">
+      <div class="chapter-photo">
+        <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-05.jpg&amp;w=600&amp;q=80" alt="Guests sharing a meal at a past Flavour Fest gathering" loading="lazy" decoding="async">
+      </div>
+      <div class="chapter-text">
+        <div class="eyebrow">Dining &amp; Culture</div>
+        <h3>Local flavors. New perspectives.</h3>
+        <p>Panama's food, people and culture, shared the way Flavour Fest has always done it — up close.</p>
+      </div>
+    </div>
+
+    <div class="chapter">
+      <div class="chapter-photo">
+        <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-08.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests relaxing together at a past event" loading="lazy" decoding="async">
+      </div>
+      <div class="chapter-text">
+        <div class="eyebrow">Wellness &amp; Community</div>
+        <h3>Make room to reconnect.</h3>
+        <p>With yourself, each other, and the place around you. Space to slow down between the music and the nights out.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="recap">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">The Journey So Far</div>
-      <h2>The biggest Flavour Fest yet is coming.</h2>
-      <p>Years of dining, culture, and nightlife — from Medellín to Panama City. This is just the beginning.</p>
+      <div class="eyebrow">Past Flavour Fest Moments</div>
+      <h2>A little of what brought us here.</h2>
+      <p>Highlights from Flavour Fest in Medellín and Panama City — not this year's lineup, just proof of what this community builds together.</p>
     </div>
 
-    <div class="gallery-head">
-      <div class="eyebrow">Since Day One</div>
+    <div class="recap-video-wrap" style="margin-top:48px;">
+      <video class="recap-video" controls playsinline preload="metadata">
+        <source src="recap/recap-video.mp4" type="video/mp4">
+      </video>
     </div>
+
     <div class="gallery-grid" id="gallery-grid"></div>
   </div>
 </section>
 
 <section id="signup">
   <div class="wrap">
-    <div class="launch">
+    <div class="final-cta">
       <div>
-        <div class="eyebrow">Coming Next</div>
-        <h2>2027 tickets and full details are coming. Be first to know.</h2>
-        <p>Early access, package pricing before anyone else, and the full weekend lineup — straight to your inbox the moment it drops.</p>
+        <div class="eyebrow">Meet Us In Panama</div>
+        <h2>Meet us in Panama.</h2>
+        <p>April 8–12, 2027. Get festival announcements and booking updates.</p>
       </div>
       <div class="signup-wrap">
         <form class="signup" id="signup-form" novalidate>
+          <label for="email-input" class="sr-only">Email address</label>
           <input type="email" id="email-input" placeholder="you@email.com" required autocomplete="email">
-          <button type="submit">Join the List</button>
+          <button type="submit" id="signup-submit">Join the List</button>
         </form>
-        <div class="signup-note" id="signup-note">We'll email you updates — takes 10 seconds.</div>
+        <div class="signup-note" id="signup-note" role="status">We'll email you updates — takes 10 seconds.</div>
       </div>
     </div>
   </div>
@@ -444,6 +428,24 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
 </footer>
 
 <script>
+  // ---------- Centralized booking setting ----------
+  // Flip this to true once WeTravel's payment restriction clears, and fill in BOOKING_URL.
+  // Every "Join the List" CTA below will automatically switch to "Book Your Experience".
+  var BOOKING_LIVE = false;
+  var BOOKING_URL = ''; // e.g. your live WeTravel checkout link
+
+  if (BOOKING_LIVE && BOOKING_URL) {
+    ['nav-cta', 'nav-cta-mobile', 'hero-cta-primary'].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) {
+        el.textContent = 'Book Your Experience';
+        el.href = BOOKING_URL;
+        el.target = '_blank';
+        el.rel = 'noopener';
+      }
+    });
+  }
+
   // ---------- Supabase email signup (writes to flavour_fest_signups) ----------
   var SUPABASE_URL = 'https://czridoqeujstfcuelzjt.supabase.co';
   var SUPABASE_KEY = 'sb_publishable_OEse8VIVsKwNqfhOXmkFDQ_NNdx39TG';
@@ -458,7 +460,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       var email = (emailInput.value || '').trim();
       if (!email) { return; }
 
-      var btn = signupForm.querySelector('button');
+      var btn = document.getElementById('signup-submit');
       var originalText = btn.textContent;
       btn.textContent = 'Joining...';
       btn.disabled = true;
@@ -490,23 +492,14 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
     });
   }
 
-  // Photo gallery — add file paths here as you get photos, e.g. 'gallery/medellin-01.jpg'
-  // Just drop the ORIGINAL, full-size photo into a "gallery" folder next to index.html and add its name below.
-  // No need to compress anything yourself — Vercel automatically resizes and compresses every
-  // photo on the fly when it's served, so full-size originals are totally fine to use here.
+  // ---------- Recap gallery (6 highlights) ----------
   var galleryPhotos = [
-    'gallery/medellin-01.jpg',
-    'gallery/medellin-02.jpg',
     'gallery/medellin-03.jpg',
     'gallery/medellin-04.jpg',
-    'gallery/medellin-05.jpg',
     'gallery/medellin-06.jpg',
     'gallery/medellin-07.jpg',
-    'gallery/medellin-08.jpg',
     'gallery/medellin-09.jpg',
-    'gallery/medellin-10.jpg',
-    'gallery/medellin-11.jpg',
-    'gallery/medellin-12.jpg',
+    'gallery/medellin-11.jpg'
   ];
   var galleryEl = document.getElementById('gallery-grid');
   if (galleryPhotos.length === 0) {
@@ -514,26 +507,27 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
   } else {
     galleryPhotos.forEach(function(src){
       var img = document.createElement('img');
-      // Requests a 600px-wide, auto-format (WebP/AVIF), compressed version via Vercel's Image Optimization API
-      img.src = '/_vercel/image?url=' + encodeURIComponent('/' + src) + '&w=600&q=75';
+      img.src = '/_vercel/image?url=' + encodeURIComponent('/' + src) + '&w=600&q=80';
       img.loading = 'lazy';
       img.decoding = 'async';
-      img.alt = 'Flavour Fest recap photo';
+      img.alt = 'Past Flavour Fest moment';
       galleryEl.appendChild(img);
     });
   }
 
-  // Hamburger menu toggle
+  // ---------- Hamburger menu toggle ----------
   var hamburger = document.getElementById('hamburger');
   var mobileMenu = document.getElementById('mobile-menu');
   hamburger.addEventListener('click', function(){
-    hamburger.classList.toggle('open');
+    var open = hamburger.classList.toggle('open');
     mobileMenu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
   mobileMenu.querySelectorAll('a').forEach(function(link){
     link.addEventListener('click', function(){
       hamburger.classList.remove('open');
       mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
     });
   });
 </script>
