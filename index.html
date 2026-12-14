@@ -263,6 +263,14 @@
   .booking-price{font-family:'Space Mono',monospace;font-size:26px;color:var(--amber);margin-top:14px;}
   .booking-actions{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-top:28px;}
   @media(max-width:680px){header #nav-cta,header .wordmark .dates{display:none;}.wordmark{white-space:nowrap;}.hamburger{flex-shrink:0;}.booking-grid{grid-template-columns:1fr;gap:24px;}.foot-links{flex-wrap:wrap;}.signup{min-width:0;width:100%;}.signup input{min-width:0;}.signup button{padding:0 16px;}}
+  .community-film{margin-top:30px;}
+  .community-film video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--ocean);border-radius:10px;}
+  .community-film figcaption,.gallery-grid figcaption{font-family:'Space Mono',monospace;font-size:10px;line-height:1.6;color:var(--ivory-dim);margin-top:10px;}
+  .chapter-photo img{aspect-ratio:4/3;}
+  .gallery-grid{margin-top:36px;}
+  .full-recap{margin-top:28px;color:var(--ivory-dim);}
+  .full-recap summary{cursor:pointer;font-size:14px;}
+  .full-recap video{margin-top:20px;}
 </style>
 
 <!-- Meta Pixel Code -->
@@ -312,7 +320,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div class="eyebrow">Bookings Open</div>
       <h1 class="hero-title">Flavour Fest<br><span class="accent">Panama 2027</span></h1>
       <div class="hero-dates">April 8–12 · Panama City, Panama</div>
-      <p class="hero-sub">Music. Dining. Culture. Connection. A gathering of music lovers, travelers and locals, returning to Panama City for the biggest Flavour Fest yet.</p>
+      <p class="hero-sub">A long weekend of music, good food and real connection. Rooted in Black culture, with Panama as our meeting place. Bring your friends—or find your people here.</p>
       <div class="hero-cta">
         <a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" id="hero-cta-primary" target="_blank" rel="noopener">Book Your Experience</a>
         <a class="btn-link" href="#experience">Explore the Experience</a>
@@ -331,11 +339,66 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
   <div class="wrap intro">
     <div class="intro-text">
       <div class="eyebrow">Welcome</div>
-      <h2 style="font-family:'Fraunces', serif; font-weight:900; font-size:clamp(28px,3.5vw,40px); margin-top:16px; line-height:1.08;">Come for the music. Connect through the culture.</h2>
-      <p style="margin-top:18px; color:var(--ivory-dim); font-size:16px; line-height:1.65; max-width:460px;">A gathering of music lovers, travelers and locals. Discover Panama through its sounds, food and people.</p>
+      <h2 style="font-family:'Fraunces', serif; font-weight:900; font-size:clamp(28px,3.5vw,40px); margin-top:16px; line-height:1.08;">Come with your people.<br>Leave with a few more.</h2>
+      <p style="margin-top:18px; color:var(--ivory-dim); font-size:16px; line-height:1.65; max-width:460px;">For the ones who travel for the music, the food and the people. Daytime connection, nights worth dressing up for, and space to experience Panama together.</p>
     </div>
     <div class="intro-photo">
-      <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-01.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests connecting at a past event" loading="lazy" decoding="async">
+      <img src="/_vercel/image?url=%2Fgallery%2Fcommunity-2026%2Fmedellin-community.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests together for a group photo at a past Medellín gathering" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="community-film-section" aria-labelledby="film-title">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">A Taste Of Our Last Panama Weekend</div><h2 id="film-title">See yourself here.</h2></div>
+    <figure class="community-film">
+      <video id="community-film" muted loop playsinline controls preload="metadata" poster="/gallery/community-2026/panama-welcome.jpg" aria-label="Twelve seconds of real Flavour Fest Panama guests at the welcome gathering, dining, boat cruise and evening celebration">
+        <source src="/recap/panama-community-highlights.mp4" type="video/mp4">
+      </video>
+      <figcaption>Real guests. Real Flavour Fest moments. Footage from our previous Panama edition.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">The Experience</div>
+      <h2>Good music. Great company. Your kind of weekend.</h2>
+      <p>From first introductions to the last dance, the weekend is built around connection. Here’s a taste of what’s planned; final venues, lineup and schedule will follow as confirmed.</p>
+    </div>
+
+    <div class="chapter">
+      <div class="chapter-photo">
+        <img src="/_vercel/image?url=%2Fgallery%2Fcommunity-2026%2Fpanama-nightlife.jpg&amp;w=600&amp;q=80" alt="Guests dancing together at a previous Flavour Fest Panama night" loading="lazy" decoding="async">
+      </div>
+      <div class="chapter-text">
+        <div class="eyebrow">Music &amp; Nightlife</div>
+        <h3>Global sounds. Shared dance floors.</h3>
+        <p>Get dressed, find your rhythm and stay for one more song. Reggae, dancehall, hip-hop and R&B set the mood for our planned Casco Viejo night.</p>
+      </div>
+    </div>
+
+    <div class="chapter reverse">
+      <div class="chapter-photo">
+        <img src="/_vercel/image?url=%2Fgallery%2Fcommunity-2026%2Fpanama-dining.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests sharing a table at a previous Panama dining experience" loading="lazy" decoding="async">
+      </div>
+      <div class="chapter-text">
+        <div class="eyebrow">Dining &amp; Culture</div>
+        <h3>Local flavors. New perspectives.</h3>
+        <p>Pull up a chair and get to know the people around you. Flavour Finds connects us with independent Panamanian food, fashion and local businesses. Personal purchases are optional and separate.</p>
+      </div>
+    </div>
+
+    <div class="chapter">
+      <div class="chapter-photo">
+        <img src="/_vercel/image?url=%2Fgallery%2Fcommunity-2026%2Fpanama-boat.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests enjoying the water together on a previous Panama cruise" loading="lazy" decoding="async">
+      </div>
+      <div class="chapter-text">
+        <div class="eyebrow">Connection &amp; Community</div>
+        <h3>Make room for the moments between.</h3>
+        <p>A sunset on the water. A new connection over a drink. A day connecting with the Colón community. Time to be present with the people and place around you.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -359,62 +422,19 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
   </div>
 </section>
 
-<section id="experience">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">The Experience</div>
-      <h2>Three chapters. One weekend.</h2>
-      <p>Broad strokes of what Flavour Fest Panama 2027 is building toward — full lineup, venues and schedule to follow as they're confirmed.</p>
-    </div>
-
-    <div class="chapter">
-      <div class="chapter-photo">
-        <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-02.jpg&amp;w=600&amp;q=80" alt="Crowd dancing at a past Flavour Fest night" loading="lazy" decoding="async">
-      </div>
-      <div class="chapter-text">
-        <div class="eyebrow">Music &amp; Nightlife</div>
-        <h3>Global sounds. Shared dance floors.</h3>
-        <p>From sunset sets to late nights out — the soundtrack that's carried every Flavour Fest so far.</p>
-      </div>
-    </div>
-
-    <div class="chapter reverse">
-      <div class="chapter-photo">
-        <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-05.jpg&amp;w=600&amp;q=80" alt="Guests sharing a meal at a past Flavour Fest gathering" loading="lazy" decoding="async">
-      </div>
-      <div class="chapter-text">
-        <div class="eyebrow">Dining &amp; Culture</div>
-        <h3>Local flavors. New perspectives.</h3>
-        <p>Panama's food, people and culture, shared the way Flavour Fest has always done it — up close.</p>
-      </div>
-    </div>
-
-    <div class="chapter">
-      <div class="chapter-photo">
-        <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-08.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests relaxing together at a past event" loading="lazy" decoding="async">
-      </div>
-      <div class="chapter-text">
-        <div class="eyebrow">Wellness &amp; Community</div>
-        <h3>Make room to reconnect.</h3>
-        <p>With yourself, each other, and the place around you. Space to slow down between the music and the nights out.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="recap">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Past Flavour Fest Moments</div>
-      <h2>A little of what brought us here.</h2>
-      <p>Highlights from Flavour Fest in Medellín and Panama City — not this year's lineup, just proof of what this community builds together.</p>
+      <div class="eyebrow">Our People. Our Memories.</div>
+      <h2>The people make the trip.</h2>
+      <p>Real moments from past Flavour Fest gatherings in Panama and Medellín. Shared tables, sunset toasts and nights spent together. Your next memories start April 8.</p>
     </div>
 
-    <div class="recap-video-wrap" style="margin-top:48px;">
-      <video class="recap-video" controls playsinline preload="metadata">
+    <details class="full-recap"><summary>Watch the earlier full recap</summary>
+      <video class="recap-video" controls playsinline preload="none">
         <source src="recap/recap-video.mp4" type="video/mp4">
       </video>
-    </div>
+    </details>
 
     <div class="gallery-grid" id="gallery-grid"></div>
   </div>
@@ -519,24 +539,29 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
 
   // ---------- Recap gallery (6 highlights) ----------
   var galleryPhotos = [
-    'gallery/medellin-03.jpg',
-    'gallery/medellin-04.jpg',
-    'gallery/medellin-06.jpg',
-    'gallery/medellin-07.jpg',
-    'gallery/medellin-09.jpg',
-    'gallery/medellin-11.jpg'
+    {src:'gallery/community-2026/panama-welcome.jpg',alt:'Friends sharing a toast at the Flavour Fest Panama welcome gathering',caption:'First-night connections · Panama'},
+    {src:'gallery/community-2026/medellin-dance.jpg',alt:'Guests raising their hands and dancing together at Flavour Fest in Medellín',caption:'One more song · Medellín'},
+    {src:'gallery/community-2026/panama-sunset.jpg',alt:'Guests toasting together against a sunset on a past Flavour Fest Panama cruise',caption:'Sunset together · Panama'},
+    {src:'gallery/community-2026/medellin-connections.jpg',alt:'Two Flavour Fest guests laughing together at a past Medellín gathering',caption:'The people you meet · Medellín'},
+    {src:'gallery/community-2026/panama-dining.jpg',alt:'Flavour Fest guests seated together during a Panama dining experience',caption:'A table worth sharing · Panama'},
+    {src:'gallery/community-2026/medellin-celebrate.jpg',alt:'A guest celebrating on the dance floor at a past Flavour Fest in Medellín',caption:'Your kind of energy · Medellín'}
   ];
   var galleryEl = document.getElementById('gallery-grid');
   if (galleryPhotos.length === 0) {
     galleryEl.innerHTML = '<div class="gallery-empty">Photos from every Flavour Fest since day one — coming soon.</div>';
   } else {
-    galleryPhotos.forEach(function(src){
+    galleryPhotos.forEach(function(photo){
       var img = document.createElement('img');
-      img.src = '/_vercel/image?url=' + encodeURIComponent('/' + src) + '&w=600&q=80';
+      img.src = '/_vercel/image?url=' + encodeURIComponent('/' + photo.src) + '&w=600&q=80';
       img.loading = 'lazy';
       img.decoding = 'async';
-      img.alt = 'Past Flavour Fest moment';
-      galleryEl.appendChild(img);
+      img.alt = photo.alt;
+      var figure = document.createElement('figure');
+      var caption = document.createElement('figcaption');
+      caption.textContent = photo.caption;
+      figure.appendChild(img);
+      figure.appendChild(caption);
+      galleryEl.appendChild(figure);
     });
   }
 
