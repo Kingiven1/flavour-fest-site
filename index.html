@@ -4,18 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flavour Fest — Panama 2027 · April 8–12</title>
-<meta name="description" content="Flavour Fest returns to Panama City, April 8–12, 2027. Music, dining, culture and connection. Join the list for festival announcements and booking updates.">
+<meta name="description" content="Flavour Fest returns to Panama City, April 8–12, 2027. Music, dining, culture and connection. Book your festival pass from $300, with a $150 deposit. Optional W Panama hotel stay.">
 
 <!-- Favicon -->
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon-2.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon-2.png">
 
 <!-- Open Graph / social preview -->
 <meta property="og:title" content="Flavour Fest — Panama 2027 · April 8–12">
 <meta property="og:description" content="Music. Dining. Culture. Connection. Flavour Fest returns to Panama City, April 8–12, 2027.">
-<meta property="og:image" content="https://www.flavourfestworldwide.com/social-share.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://www.flavourfestworldwide.com/gallery/flavour-fest-panama-2027.png">
 <meta property="og:url" content="https://www.flavourfestworldwide.com">
 <meta property="og:type" content="website">
 
@@ -23,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Flavour Fest — Panama 2027 · April 8–12">
 <meta name="twitter:description" content="Music. Dining. Culture. Connection. Flavour Fest returns to Panama City, April 8–12, 2027.">
-<meta name="twitter:image" content="https://www.flavourfestworldwide.com/social-share.jpg">
+<meta name="twitter:image" content="https://www.flavourfestworldwide.com/gallery/flavour-fest-panama-2027.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -258,6 +256,13 @@
     html{scroll-behavior:auto;}
     *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
   }
+  .booking-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px;}
+  .booking-tier{border-top:1px solid var(--amber);padding-top:20px;}
+  .booking-tier h3{font-family:'Fraunces',serif;font-size:27px;line-height:1.15;}
+  .booking-tier p,.booking-details{color:var(--ivory-dim);line-height:1.65;margin-top:12px;}
+  .booking-price{font-family:'Space Mono',monospace;font-size:26px;color:var(--amber);margin-top:14px;}
+  .booking-actions{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-top:28px;}
+  @media(max-width:680px){.booking-grid{grid-template-columns:1fr;gap:24px;}.foot-links{flex-wrap:wrap;}.signup{min-width:0;width:100%;}.signup input{min-width:0;}.signup button{padding:0 16px;}}
 </style>
 
 <!-- Meta Pixel Code -->
@@ -287,7 +292,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
     <a href="#experience">Experience</a>
     <a href="#recap">Recap</a>
     <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Stay Connected</a>
-    <a class="btn-primary" href="#signup" id="nav-cta">Join the List</a>
+    <a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" id="nav-cta" target="_blank" rel="noopener">Book Your Experience</a>
     <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -298,18 +303,18 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
   <a href="#experience">Experience</a>
   <a href="#recap">Recap</a>
   <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Stay Connected</a>
-  <a class="btn-primary" href="#signup" id="nav-cta-mobile">Join the List</a>
+  <a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" id="nav-cta-mobile" target="_blank" rel="noopener">Book Your Experience</a>
 </div>
 
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-text">
-      <div class="eyebrow">Save The Date</div>
+      <div class="eyebrow">Bookings Open</div>
       <h1 class="hero-title">Flavour Fest<br><span class="accent">Panama 2027</span></h1>
       <div class="hero-dates">April 8–12 · Panama City, Panama</div>
       <p class="hero-sub">Music. Dining. Culture. Connection. A gathering of music lovers, travelers and locals, returning to Panama City for the biggest Flavour Fest yet.</p>
       <div class="hero-cta">
-        <a class="btn-primary" href="#signup" id="hero-cta-primary">Join the List</a>
+        <a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" id="hero-cta-primary" target="_blank" rel="noopener">Book Your Experience</a>
         <a class="btn-link" href="#experience">Explore the Experience</a>
       </div>
     </div>
@@ -332,6 +337,25 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
     <div class="intro-photo">
       <img src="/_vercel/image?url=%2Fgallery%2Fmedellin-01.jpg&amp;w=600&amp;q=80" alt="Flavour Fest guests connecting at a past event" loading="lazy" decoding="async">
     </div>
+  </div>
+</section>
+
+<section id="passes">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Your Place In Panama</div>
+      <h2>One pass. A weekend of connection.</h2>
+      <p>April 8–12, 2027. The same festival experience at every release. Book early for the best available rate.</p>
+    </div>
+    <div class="booking-grid">
+      <div class="booking-tier"><h3>Early Bird</h3><div class="booking-price">$300</div><p>Through January 3, 2027<br>Reserve with a $150 deposit.</p></div>
+      <div class="booking-tier"><h3>Regular</h3><div class="booking-price">$350</div><p>January 4–February 28, 2027<br>$150 deposit through February 14.</p></div>
+      <div class="booking-tier"><h3>Final Release</h3><div class="booking-price">$400</div><p>March 1–April 1, 2027<br>Full payment at booking.</p></div>
+    </div>
+    <p class="booking-details">Festival balances are due February 15, 2027. Bookings from February 15 require full payment. Checkout fees are additional and shown before payment. Choose the lowest available Festival Pass rate at checkout.</p>
+    <p class="booking-details">Stay with us: optional W Panama king room, four nights, April 8–12, for $1,000 per room. $250 deposit, then $375 January 15 and $375 February 15. Hotel arrangements are subject to written confirmation; an unavailable hotel booking is refunded in full, including its deposit. Select one hotel add-on per room. Each attendee needs a Festival Pass.</p>
+    <p class="booking-details">Kickoff mixer. Casco Viejo nightlife. Sunset boat cruise. Flavour Finds. Colón community give-back day. Final venues, times and detailed inclusions will be shared as confirmed. Flights and hotel accommodation are separate from the Festival Pass.</p>
+    <div class="booking-actions"><a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" target="_blank" rel="noopener">Get Your Festival Pass</a><a class="btn-link" href="/policies.html">Read Booking Terms</a></div>
   </div>
 </section>
 
@@ -402,7 +426,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div>
         <div class="eyebrow">Meet Us In Panama</div>
         <h2>Meet us in Panama.</h2>
-        <p>April 8–12, 2027. Get festival announcements and booking updates.</p>
+        <p>April 8–12, 2027. Book your place above, or join the list for festival announcements.</p>
       </div>
       <div class="signup-wrap">
         <form class="signup" id="signup-form" novalidate>
@@ -422,6 +446,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
     <div class="foot-links">
       <a href="https://www.instagram.com/flavourfestworldwide" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@flavourfestworldwide" target="_blank" rel="noopener">TikTok</a>
+      <a href="/policies.html">Booking Terms</a>
       <a href="#signup">Join the List</a>
     </div>
   </div>
@@ -429,10 +454,10 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
 
 <script>
   // ---------- Centralized booking setting ----------
-  // Flip this to true once WeTravel's payment restriction clears, and fill in BOOKING_URL.
-  // Every "Join the List" CTA below will automatically switch to "Book Your Experience".
-  var BOOKING_LIVE = false;
-  var BOOKING_URL = ''; // e.g. your live WeTravel checkout link
+  // Published WeTravel booking page for Flavour Fest Panama 2027.
+  // Keep the primary booking buttons aligned with the published checkout.
+  var BOOKING_LIVE = true;
+  var BOOKING_URL = 'https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647';
 
   if (BOOKING_LIVE && BOOKING_URL) {
     ['nav-cta', 'nav-cta-mobile', 'hero-cta-primary'].forEach(function(id){
