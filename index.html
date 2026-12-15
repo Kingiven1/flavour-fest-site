@@ -275,6 +275,13 @@
   .chapter-text .chapter-note{font-size:12px;line-height:1.6;opacity:.75;}
   .gallery-grid figure{min-width:0;}
   .colon-chapter .chapter-photo img{aspect-ratio:16/9;}
+  .ticket-release{margin-top:36px;padding-top:28px;border-top:1px solid var(--line);}
+  .ticket-release h3{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(25px,3vw,32px);line-height:1.15;margin-top:12px;}
+  .ticket-release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:22px;}
+  .ticket-release-grid h4{font-size:16px;font-weight:600;line-height:1.4;}
+  .ticket-release-grid p{font-size:14px;line-height:1.65;color:var(--ivory-dim);margin-top:8px;}
+  .ticket-release .btn-link{display:inline-block;margin-top:22px;}
+  @media(max-width:680px){.ticket-release-grid{grid-template-columns:1fr;gap:22px;}}
 </style>
 
 <!-- Meta Pixel Code -->
@@ -436,6 +443,21 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
     <p class="booking-details">Stay with us at W Panama, April 8–12: king room $250 per night ($1,000 for four nights), or double room $275 per night ($1,100 for four nights). Prices are per room. Reserve either room with a $250 deposit. The king balance is two $375 payments; the double balance is two $425 payments, due January 15 and February 15, 2027. Hotel arrangements are subject to written confirmation; an unavailable hotel booking is refunded in full, including its deposit. Select one hotel add-on per room. Each attendee needs a Festival Pass.</p>
     <p class="booking-details">Kickoff mixer. Casco Viejo nightlife. Sunset boat cruise. Flavour Finds. Colón community give-back day. Final venues, times and detailed inclusions will be shared as confirmed. Flights and hotel accommodation are separate from the Festival Pass.</p>
     <div class="booking-actions"><a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" target="_blank" rel="noopener">Get Your Festival Pass</a><a class="btn-link" href="/policies.html">Read Booking Terms</a></div>
+    <aside class="ticket-release" aria-labelledby="ticket-release-heading">
+      <div class="eyebrow">Coming Soon</div>
+      <h3 id="ticket-release-heading">More ways to join us.</h3>
+      <div class="ticket-release-grid">
+        <div>
+          <h4>Panama local tickets</h4>
+          <p>Tickets for Panama locals will launch with separate local pricing. Details coming soon.</p>
+        </div>
+        <div>
+          <h4>Individual event tickets</h4>
+          <p>Join us for individual Flavour Fest events. À la carte tickets are launching soon.</p>
+        </div>
+      </div>
+      <a class="btn-link" href="#signup">Get ticket updates</a>
+    </aside>
   </div>
 </section>
 
@@ -463,7 +485,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div>
         <div class="eyebrow">Meet Us In Panama</div>
         <h2>Meet us in Panama.</h2>
-        <p>April 8–12, 2027. Book your place above, or join the list for festival announcements.</p>
+        <p>April 8–12, 2027. Book your place above, or join the list for local pricing, individual event ticket releases and festival announcements.</p>
       </div>
       <div class="signup-wrap">
         <form class="signup" id="signup-form" novalidate>
