@@ -262,6 +262,14 @@
   .booking-tier p,.booking-details{color:var(--ivory-dim);line-height:1.65;margin-top:12px;}
   .booking-price{font-family:'Space Mono',monospace;font-size:26px;color:var(--amber);margin-top:14px;}
   .booking-actions{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-top:28px;}
+  .pass-inclusions{margin-top:34px;}
+  .pass-inclusions h3{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,34px);line-height:1.2;}
+  .pass-inclusion-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin-top:24px;}
+  .pass-inclusion{border-top:1px solid var(--line);padding-top:18px;}
+  .pass-inclusion .day{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--amber);text-transform:uppercase;}
+  .pass-inclusion h4{font-size:19px;line-height:1.3;margin-top:10px;}
+  .pass-inclusion p{font-size:15px;line-height:1.65;color:var(--ivory-dim);margin-top:9px;}
+  @media(max-width:680px){.pass-inclusion-grid{grid-template-columns:1fr;gap:22px;}}
   .hotel-addon{margin-top:36px;padding-top:28px;border-top:1px solid var(--line);}
   .hotel-addon h3{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(25px,3vw,32px);line-height:1.15;margin-top:12px;}
   .festival-faq .faq-list{max-width:920px;margin-top:32px;}
@@ -393,7 +401,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div class="chapter-text">
         <div class="eyebrow">Music &amp; Nightlife</div>
         <h3>Global sounds. Shared dance floors.</h3>
-        <p>Get dressed, find your rhythm and stay for one more song. Reggae, dancehall, hip-hop and R&B set the mood for our planned Casco Viejo night.</p>
+        <p>Get dressed, find your rhythm and stay for one more song. Reggae, dancehall, hip-hop and R&amp;B set the mood for Friday’s Casco Viejo Block Party. Your Festival Pass includes admission and one welcome drink; additional drinks and purchases are paid separately.</p>
       </div>
     </div>
 
@@ -404,7 +412,8 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div class="chapter-text">
         <div class="eyebrow">Dining &amp; Culture</div>
         <h3>Local flavors. New perspectives.</h3>
-        <p>Pull up a chair and get to know the people around you. Flavour Finds connects us with independent Panamanian food, fashion and local businesses. Personal purchases are optional and separate.</p>
+        <p>Friday’s Flavour Finds brings us together with local vendors and independent Panamanian businesses. Explore, shop and support the people behind the flavour. Vendor tastings are still being arranged; food, drinks and shopping purchases are paid separately unless specifically included.</p>
+        <p>Later, pull up a chair at our dinner party. Admission is included with your Festival Pass; guests pay for their own food and drinks. Venue to be announced.</p>
       </div>
     </div>
 
@@ -415,7 +424,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div class="chapter-text">
         <div class="eyebrow">Sunset On The Water</div>
         <h3>Let the evening find you.</h3>
-        <p>Open water, a Panama sunset and the people you came to connect with. Saturday takes the weekend onto the water for a sunset cruise. Vessel and onboard inclusions will be confirmed.</p>
+        <p>Open water, a Panama sunset and the people you came to connect with. Saturday, April 10 is our sunset boat cruise. Your Festival Pass includes cruise admission, food and one welcome drink. Additional drinks and purchases are paid separately; an open bar is not included. Vessel, menu, boarding location and times will be shared as confirmed.</p>
       </div>
     </div>
 
@@ -426,7 +435,7 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <div class="chapter-text">
         <div class="eyebrow">Colón &amp; Community</div>
         <h3>More than a place.<br>A connection.</h3>
-        <p>Fresh coconut. A rhythm you feel before you hear it. Stories shared with the people who call Colón home. Sunday brings us together for a planned community give-back day, DJs and a short city tour.</p>
+        <p>A rhythm you feel before you hear it. Stories shared with the people who call Colón home. Sunday’s Culture &amp; Community Day includes round-trip bus transportation from Panama City, a city tour, DJs and a community giveback experience. Pickup details and departure and return times will be shared in the final itinerary.</p>
         <p class="chapter-note">Photographed on our previous Colón visit. The 2027 community partner and activities will be confirmed.</p>
       </div>
     </div>
@@ -441,19 +450,32 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
       <h2>One pass. A weekend of connection.</h2>
       <p>Your Festival Pass covers access to all Flavour Fest events. Buy your pass on its own and stay wherever you like—hotel accommodation is completely optional. Every pass release includes the same event access; book early for the best available rate.</p>
     </div>
+    <div class="pass-inclusions" aria-labelledby="pass-inclusions-heading">
+      <h3 id="pass-inclusions-heading">What your Festival Pass includes.</h3>
+      <div class="pass-inclusion-grid">
+        <article class="pass-inclusion"><div class="day">Thursday · April 8</div><h4>Welcome Gathering</h4><p>Admission to our welcome event. Meet your Flavour Fest people and ease into the weekend. Venue and timing to be announced.</p></article>
+        <article class="pass-inclusion"><div class="day">Friday daytime · April 9</div><h4>Flavour Finds</h4><p>Access to our local-vendor experience. Explore Panama’s flavours and support local businesses. Vendor tastings are still being arranged; food, drinks and shopping purchases are paid separately unless specifically included.</p></article>
+        <article class="pass-inclusion"><div class="day">Friday evening · April 9</div><h4>Dinner Party</h4><p>Admission to our dinner gathering, with the venue to be announced. Guests pay for their own food and drinks.</p></article>
+        <article class="pass-inclusion"><div class="day">Friday night · April 9</div><h4>Casco Viejo Block Party</h4><p>Admission and one welcome drink. Come for the music, shared dance floors and good company. Additional drinks and purchases are paid separately.</p></article>
+        <article class="pass-inclusion"><div class="day">Saturday · April 10</div><h4>Sunset Boat Cruise</h4><p>Cruise admission, food and one welcome drink. Additional drinks and purchases are paid separately. Vessel, menu, boarding location and times will be shared as confirmed.</p></article>
+        <article class="pass-inclusion"><div class="day">Sunday · April 11</div><h4>Colón Culture &amp; Community Day</h4><p>Round-trip bus transportation from Panama City, a city tour, DJs and a community giveback experience. Community partner, activities and bus pickup details will be shared in the final itinerary.</p></article>
+      </div>
+      <p class="booking-details">Guests arrange and pay for transportation to all activities except the included round-trip Colón bus. Uber and taxis are options for getting around. Final venues and event times will be shared as confirmed.</p>
+    </div>
     <div class="booking-grid">
       <div class="booking-tier"><h3>Early Bird</h3><div class="booking-price">$300</div><p>Through January 3, 2027<br>Reserve with a $150 deposit.</p></div>
       <div class="booking-tier"><h3>Regular</h3><div class="booking-price">$350</div><p>January 4–February 28, 2027<br>$150 deposit through February 14.</p></div>
       <div class="booking-tier"><h3>Final Release</h3><div class="booking-price">$400</div><p>March 1–April 1, 2027<br>Full payment at booking.</p></div>
     </div>
     <p class="booking-details">Festival balances are due February 15, 2027. Bookings from February 15 require full payment. Checkout fees are additional and shown before payment. Choose the lowest available Festival Pass rate at checkout.</p>
-    <p class="booking-details">Kickoff mixer. Casco Viejo nightlife. Sunset boat cruise. Flavour Finds. Colón community give-back day. Final venues, times and detailed inclusions will be shared as confirmed. Flights and hotel accommodation are separate from the Festival Pass.</p>
+    <p class="booking-details">Meals and drinks are paid separately except the food and welcome drink on Saturday’s cruise and one welcome drink at the Casco Viejo Block Party. An open bar and unlimited drinks are not included. Flights and hotel accommodation are separate from the Festival Pass.</p>
     <div class="booking-actions"><a class="btn-primary" href="https://www.wetravel.com/trips/flavour-fest-panama-2027-flavour-festival-8036763647" target="_blank" rel="noopener">Get Your Festival Pass</a><a class="btn-link" href="/policies.html">Read Booking Terms</a></div>
     <aside class="hotel-addon" aria-labelledby="hotel-addon-heading">
       <div class="eyebrow">Optional Hotel Add-On</div>
       <h3 id="hotel-addon-heading">Stay with us at W Panama.</h3>
       <p class="booking-details">Want to stay with the group? Add a W Panama room to your booking. Already live in Panama or have your own accommodation? Simply book your Festival Pass—no hotel booking is required.</p>
-      <p class="booking-details">April 8–12: king room $250 per night ($1,000 for four nights), or double room $275 per night ($1,100 for four nights). Prices are per room. Reserve either room with a $250 deposit. The king balance is two $375 payments; the double balance is two $425 payments, due January 15 and February 15, 2027. Hotel arrangements are subject to written confirmation; an unavailable hotel booking is refunded in full, including its deposit. Select one hotel add-on per room. Festival Passes are purchased separately for each person attending.</p>
+      <p class="booking-details">Check in April 8 and check out April 12, 2027: king room $250 per night ($1,000 for four nights), or double room $275 per night ($1,100 for four nights). Prices are per room. Reserve either room with a $250 deposit. The king balance is two $375 payments; the double balance is two $425 payments, due January 15 and February 15, 2027. Hotel arrangements are subject to written confirmation; an unavailable hotel booking is refunded in full, including its deposit. Select one hotel add-on per room. Festival Passes are purchased separately for each person attending.</p>
+      <p class="booking-details">Daily buffet breakfast is included for registered room guests, along with access to the hotel amenities included with the reservation. Discounted extensions up to two nights before and two nights after the April 8–12 stay can be arranged on request, subject to availability and a separate quote. Extra nights and upgrades are not included in the four-night room price.</p>
     </aside>
     <aside class="ticket-release" aria-labelledby="ticket-release-heading">
       <div class="eyebrow">Coming Soon</div>
@@ -482,11 +504,27 @@ src="https://www.facebook.com/tr?id=1983899702327588&ev=PageView&noscript=1"
     <div class="faq-list">
       <details open>
         <summary>Are food and drinks included?</summary>
-        <p>The Festival Pass price covers access to all Flavour Fest events. Food and welcome drinks may be offered at selected events; specific inclusions will be confirmed in the final itinerary. An open bar and unlimited drinks are not included.</p>
+        <p>Your Festival Pass includes food and one welcome drink on Saturday’s sunset boat cruise, plus one welcome drink at the Casco Viejo Block Party. Dinner party admission is included, but guests pay for their own food and drinks. Meals, drinks and vendor purchases are otherwise paid separately unless specifically listed as included. Vendor tastings are still being arranged. An open bar and unlimited drinks are not included.</p>
       </details>
       <details>
         <summary>Do I need to book a hotel with my Festival Pass?</summary>
         <p>No. Buy your Festival Pass on its own and stay wherever you like. The W Panama hotel stay is an optional add-on for guests who want to stay with the group.</p>
+      </details>
+      <details>
+        <summary>Is transportation included?</summary>
+        <p>Round-trip bus transportation from Panama City to Colón is included for Sunday’s Culture &amp; Community Day. Guests arrange and pay for their own transportation to all other activities, including Saturday’s cruise departure point. Uber and taxis are options. Bus pickup details and departure and return times will be shared in the final itinerary.</p>
+      </details>
+      <details>
+        <summary>What is included with the W Panama stay?</summary>
+        <p>The optional hotel add-on covers one selected room for four nights, with check-in April 8 and check-out April 12, 2027. Daily buffet breakfast is included for registered room guests, along with access to hotel amenities included with the reservation. Prices are per room; each festival attendee purchases a separate Festival Pass.</p>
+      </details>
+      <details>
+        <summary>Can I arrive early or stay longer?</summary>
+        <p>Discounted hotel extensions up to two nights before and two nights after the April 8–12 stay can be arranged on request, subject to availability and a separate quote. Extra nights and upgrades are not included in the four-night room price. Contact the organizer through the booking page to request an extension.</p>
+      </details>
+      <details>
+        <summary>Where can I find payment dates and cancellation terms?</summary>
+        <p>Festival balances are due February 15, 2027. Bookings from February 15 require full payment. Festival and hotel deposits are nonrefundable for traveler cancellations. Review the <a href="/policies.html">full booking terms</a> for hotel installment dates, cancellation deadlines, transfers and organizer cancellation provisions before paying.</p>
       </details>
       <details>
         <summary>Can I buy individual event tickets or Panama local tickets?</summary>
